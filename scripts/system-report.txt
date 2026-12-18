@@ -1,0 +1,23 @@
+==================================
+       SYSTEM INFORMATION
+==================================
+Hostname: devops-vm
+Uptime: up 3 hours, 45 minutes
+CPU Core(s): 2
+
+==================================
+        DISK INFORMATION
+==================================
+Filesystem                         Size  Used Avail Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv   19G  5.6G   12G  32% /
+==================================
+       NETWORK INFORMATION
+==================================
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 metric 100 fe80::a00:27ff:fef4:c2a6/64 
+==================================
+       SSH SERVICE STATUS
+==================================
+SSH Status: ACTIVE
+
+System check completed.
